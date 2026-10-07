@@ -1,1 +1,3 @@
-*.DS_Store
+*.DS_Storebuild/
+*.egg-info/
+__pycache__/
